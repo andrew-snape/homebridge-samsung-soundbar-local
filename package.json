@@ -26,9 +26,9 @@
     "config.schema.json"
   ],
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "homebridge": "^1.8.0",
-    "typescript": "^5.5.0"
+    "@types/node": "^26.6.11",
+    "homebridge": "^2.5.1",
+    "typescript": "^7.0.2"
   },
   "author": "Andrew Snape",
   "repository": {
